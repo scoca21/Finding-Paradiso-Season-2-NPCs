@@ -770,27 +770,17 @@
 		<DialogueCueId>Dropship_TargetIsApproaching</DialogueCueId>
 		<Entries>
 			<Entry>
-				<Message>The dropship target is approaching; compare the reading with the last observation.</Message>
+				<Message>The dropship target is approaching. Mark the coordinates and proceed.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>The omen has a physical cause: the dropship target is approaching. Test it before acting.</Message>
+				<Message>The dropship target is approaching. Preserve the updates in the database.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>Under Odin's eye, the dropship target is approaching. Check instruments before course.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>By measured sign, the dropship target is approaching. Continue the survey while the signal holds.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>In the ledger of the living, the dropship target is approaching. Keep the instruments steady.</Message>
+				<Message>The dropship target is approaching. Check instruments to ensure accurate course.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
@@ -800,27 +790,17 @@
 		<DialogueCueId>Fighter_TargetIsApproaching</DialogueCueId>
 		<Entries>
 			<Entry>
-				<Message>No saga is needed: the fighter target is approaching. Mark the coordinates and proceed.</Message>
+				<Message>The fighter target is approaching. Mark the coordinates and proceed.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>Let the record show the fighter target is approaching; the next decision remains empirical.</Message>
+				<Message>Fighter target is approaching. Preserve the updates in the database.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>The ravens would carry this finding: the fighter target is approaching; evidence outranks rumor.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>The fighter target is approaching; compare the reading with the last observation.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>The omen has a physical cause: the fighter target is approaching. Test it before acting.</Message>
+				<Message>The fighter target is approaching. Check instruments to ensure accurate course.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
@@ -830,27 +810,17 @@
 		<DialogueCueId>Freighter_TargetIsApproaching</DialogueCueId>
 		<Entries>
 			<Entry>
-				<Message>In the ledger of the living, the freighter target is approaching. Keep the instruments steady.</Message>
+				<Message>The freighter target is approaching. Mark the coordinates and proceed.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>Readout confirms that the freighter target is approaching; preserve the measurement in the archive.</Message>
+				<Message>Freighter target is approaching. Preserve the updates in the database.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>Archive this result -- the freighter target is approaching. Let the next order follow the data.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>No saga is needed: the freighter target is approaching. Mark the coordinates and proceed.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>Let the record show the freighter target is approaching; the next decision remains empirical.</Message>
+				<Message>The freighter target is approaching. Check instruments to ensure accurate course.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
@@ -860,27 +830,17 @@
 		<DialogueCueId>Gunship_TargetIsApproaching</DialogueCueId>
 		<Entries>
 			<Entry>
-				<Message>The omen has a physical cause: the gunship target is approaching. Test it before acting.</Message>
+				<Message>Gunship target is approaching. Mark the coordinates and proceed.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>Under Odin's eye, the gunship target is approaching. Check instruments before course.</Message>
+				<Message>The gunship target is approaching. Preserve the updates in the database.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>By measured sign, the gunship target is approaching. Continue the survey while the signal holds.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>In the ledger of the living, the gunship target is approaching. Keep the instruments steady.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>Readout confirms that the gunship target is approaching; preserve the measurement in the archive.</Message>
+				<Message>The gunship target is approaching. Check instruments to ensure accurate course.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
@@ -890,27 +850,17 @@
 		<DialogueCueId>Dropship_ApproachingTarget</DialogueCueId>
 		<Entries>
 			<Entry>
-				<Message>The ravens would carry this finding: the dropship is approaching its target; evidence outranks rumor.</Message>
+				<Message>The dropship is approaching. Mark the coordinates and proceed.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>The dropship is approaching its target; compare the reading with the last observation.</Message>
+				<Message>The dropship is approaching its target. Preserve the updates in the database.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>The omen has a physical cause: the dropship is approaching its target. Test it before acting.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>Under Odin's eye, the dropship is approaching its target. Check instruments before course.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>By measured sign, the dropship is approaching its target. Continue the survey while the signal holds.</Message>
+				<Message>Dropship is approaching its target. Check instruments to ensure accurate course.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
@@ -920,27 +870,17 @@
 		<DialogueCueId>Fighter_ApproachingTarget</DialogueCueId>
 		<Entries>
 			<Entry>
-				<Message>Archive this result -- the fighter is approaching its target. Let the next order follow the data.</Message>
+				<Message>Fighter is approaching its target. Mark the coordinates and proceed.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>No saga is needed: the fighter is approaching its target. Mark the coordinates and proceed.</Message>
+				<Message>The fighter is approaching its target. Preserve the updates in the database.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>Let the record show the fighter is approaching its target; the next decision remains empirical.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>The ravens would carry this finding: the fighter is approaching its target; evidence outranks rumor.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>The fighter is approaching its target; compare the reading with the last observation.</Message>
+				<Message>The fighter is approaching its target. Check instruments to ensure accurate course.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
@@ -950,27 +890,17 @@
 		<DialogueCueId>Freighter_ApproachingTarget</DialogueCueId>
 		<Entries>
 			<Entry>
-				<Message>By measured sign, the freighter is approaching its target. Continue the survey while the signal holds.</Message>
+				<Message>The freighter is approaching its target. Mark the coordinates and proceed.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>In the ledger of the living, the freighter is approaching its target. Keep the instruments steady.</Message>
+				<Message>Freighter is approaching its target. Preserve the updates in the database.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>Readout confirms that the freighter is approaching its target; preserve the measurement in the archive.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>Archive this result -- the freighter is approaching its target. Let the next order follow the data.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>No saga is needed: the freighter is approaching its target. Mark the coordinates and proceed.</Message>
+				<Message>The freighter is approaching its target. Check instruments to ensure accurate course.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
@@ -980,17 +910,17 @@
 		<DialogueCueId>Gunship_ApproachingTarget</DialogueCueId>
 		<Entries>
 			<Entry>
-				<Message>The gunship is approaching its target; compare the reading with the last observation.</Message>
+				<Message>Gunship is approaching its target. Mark the coordinates and proceed.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>The omen has a physical cause: the gunship is approaching its target. Test it before acting.</Message>
+				<Message>The gunship is approaching its target. Preserve the updates in the database.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>Under Odin's eye, the gunship is approaching its target. Check instruments before course.</Message>
+				<Message>Gunship is approaching its target. Check instruments to ensure accurate course.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
