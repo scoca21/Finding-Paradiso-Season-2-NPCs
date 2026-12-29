@@ -5,27 +5,22 @@
 		<DialogueCueId>EnemyDestroyed</DialogueCueId>
 		<Entries>
 			<Entry>
-				<Message>Apparently, the hostile contact is destroyed. That should be useful to someone billing this job.</Message>
+				<Message>Hostile contact destroyed. Heck yeah, bonuses for everyone.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>Noted: the hostile contact is destroyed. I was promised a simpler assignment.</Message>
+				<Message>The hostile contact is destroyed. Anyone know where the nearest bar is?.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>The hostile contact is destroyed; nobody has explained whether this is included.</Message>
+				<Message>Hostile contact is destroyed. That was part of the job, right?</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>We can work with this: the hostile contact is destroyed. Please do not add a second emergency.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>The hostile contact is destroyed -- excellent, another detail for the report.</Message>
+				<Message>We destroyed the hostile contact. Someone write that down for the invoice.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
@@ -35,27 +30,22 @@
 		<DialogueCueId>EnemyDestroyedwithPlayerHelp</DialogueCueId>
 		<Entries>
 			<Entry>
-				<Message>We have confirmed that the hostile contact fell with allied help; please keep the expensive parts attached.</Message>
+				<Message>Confirmed hostile contact fell with ground support. Are everyone's limbs accounted for?</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>If the hostile contact fell with allied help, then let us finish before the contract becomes complicated.</Message>
+				<Message>Hostile contact fell, thanks for the assist. You're not getting a cut of the contract fee, though.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>For the record, the hostile contact fell with allied help. For the invoice, I need a new line item.</Message>
+				<Message>The hostile contact is down. Does anyone know if that's what was supposed to happen?.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>Apparently, the hostile contact fell with allied help. That should be useful to someone billing this job.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>Noted: the hostile contact fell with allied help. I was promised a simpler assignment.</Message>
+				<Message>Apparently, the hostile contact fell with allied help. Way to go, allied help.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
@@ -65,27 +55,22 @@
 		<DialogueCueId>EnemyDestroyedwithPlayerMadeFinalShot</DialogueCueId>
 		<Entries>
 			<Entry>
-				<Message>The allied final shot ended the hostile contact -- excellent, another detail for the report.</Message>
+				<Message>Hey, nice shot! Hostile contact destroyed.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>The situation is now this: the allied final shot ended the hostile contact. I hope the rate covers it.</Message>
+				<Message>Woah, nice shot! Hostile destroyed. Drinks are on you tonight.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>The allied final shot ended the hostile contact. That sounds manageable, which is usually when it is not.</Message>
+				<Message>That did it, hostile contact is finished. And hopefully this contract is finished.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>We have confirmed that the allied final shot ended the hostile contact; please keep the expensive parts attached.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>If the allied final shot ended the hostile contact, then let us finish before the contract becomes complicated.</Message>
+				<Message>Way to snipe that, hostile destroyed. Let's get out of here.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
