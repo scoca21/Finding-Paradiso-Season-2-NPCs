@@ -80,27 +80,22 @@
 		<DialogueCueId>DamageByFriendlyOrNeutral</DialogueCueId>
 		<Entries>
 			<Entry>
-				<Message>Noted: friendly or neutral fire struck our hull. I was promised a simpler assignment.</Message>
+				<Message>We're hit! Who did that?</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>Friendly or neutral fire struck our hull; nobody has explained whether this is included.</Message>
+				<Message>We're taking hits! Raise shields! What? We don't have shields? Dammit!</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>We can work with this: friendly or neutral fire struck our hull. Please do not add a second emergency.</Message>
+				<Message>Looks like we're taking hits. Watch the friendly fire, idiots.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>Friendly or neutral fire struck our hull -- excellent, another detail for the report.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>The situation is now this: friendly or neutral fire struck our hull. I hope the rate covers it.</Message>
+				<Message>We're taking fire! Might be enemies, might be us. Lock in everyone, no rookie mistakes.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
@@ -110,27 +105,22 @@
 		<DialogueCueId>UnderFire</DialogueCueId>
 		<Entries>
 			<Entry>
-				<Message>If hostile weapons are engaging us, then let us finish before the contract becomes complicated.</Message>
+				<Message>Damn, they spotted us! We're taking hits.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>For the record, hostile weapons are engaging us. For the invoice, I need a new line item.</Message>
+				<Message>Hostiles firing! Can anyone figure out how to do a damage report?</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>Apparently, hostile weapons are engaging us. That should be useful to someone billing this job.</Message>
+				<Message>Apparently, hostile weapons are engaging us. Stay alert people!</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>Noted: hostile weapons are engaging us. I was promised a simpler assignment.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>Hostile weapons are engaging us; nobody has explained whether this is included.</Message>
+				<Message>Hostile weapons firing! Are we planning on firing back or just sitting here?</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
@@ -140,27 +130,22 @@
 		<DialogueCueId>UnderFireHealthLow</DialogueCueId>
 		<Entries>
 			<Entry>
-				<Message>The situation is now this: hull integrity has fallen to a critical level. I hope the rate covers it.</Message>
+				<Message>Sit rep: hull integrity is critical. Whatever we're doing, we better do it soon.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>Hull integrity has fallen to a critical level. That sounds manageable, which is usually when it is not.</Message>
+				<Message>Hull is nearly busted. We've only got a few more tries here people.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>We have confirmed that hull integrity has fallen to a critical level; please keep the expensive parts attached.</Message>
+				<Message>Hull integrity is nearly gone. Can we please try and keep the expensive parts attached?</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>If hull integrity has fallen to a critical level, then let us finish before the contract becomes complicated.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>For the record, hull integrity has fallen to a critical level. For the invoice, I need a new line item.</Message>
+				<Message>Hull is critical. Time to lock in people or we're not getting a contract bonus.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
@@ -170,27 +155,22 @@
 		<DialogueCueId>UnderFireGoingDown</DialogueCueId>
 		<Entries>
 			<Entry>
-				<Message>The vessel is going down under fire; nobody has explained whether this is included.</Message>
+				<Message>Ship's going down! If you've got a parachute now is the time to put it on.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>We can work with this: the vessel is going down under fire. Please do not add a second emergency.</Message>
+				<Message>Okay we are currently going down. Please no one add a second emergency.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>The vessel is going down under fire -- excellent, another detail for the report.</Message>
+				<Message>Bad news: ship is going down. That's it, there is no good news.</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
 			<Entry>
-				<Message>The situation is now this: the vessel is going down under fire. I hope the rate covers it.</Message>
-				<AudioId />
-				<Weights>1</Weights>
-			</Entry>
-			<Entry>
-				<Message>The vessel is going down under fire. That sounds manageable, which is usually when it is not.</Message>
+				<Message>Dammit, the ship is going down. Better drink the rest of the beer quickly!</Message>
 				<AudioId />
 				<Weights>1</Weights>
 			</Entry>
